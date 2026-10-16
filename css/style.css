@@ -351,3 +351,69 @@ a:hover { color: var(--accent-hover); }
   .brand { flex-direction: column; gap: 2px; }
   .brand-name { font-size: 19px; }
 }
+
+/* ---------- 演出（浮き上がり・背景の文字） ---------- */
+/* JavaScript が動くときだけ隠す。動かない環境では、そのまま読める。 */
+.js .hero-copy > *,
+.js .hero-visual,
+.js .sec-head > *,
+.js .problem,
+.js .about-head > *,
+.js .about-body > *,
+.js .strength,
+.js .diff,
+.js .case,
+.js .step,
+.js .plan,
+.js .faq-list > *,
+.js .contact-head > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s cubic-bezier(0.22, 0.61, 0.26, 1), transform 1s cubic-bezier(0.22, 0.61, 0.26, 1);
+}
+.js .is-in { opacity: 1; transform: none; }
+
+/* 背景にうっすら浮かぶ大きな文字 */
+.problems, .about, .strengths, .cases, .flow, .pricing, .faq, .contact { position: relative; overflow: hidden; }
+.problems > .wrap, .about > .wrap, .strengths > .wrap, .cases > .wrap,
+.flow > .wrap, .pricing > .wrap, .faq > .wrap, .contact > .wrap { position: relative; z-index: 1; }
+.wm {
+  position: absolute;
+  top: 50%;
+  right: -0.04em;
+  margin-top: -0.52em;
+  z-index: 0;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  font-size: clamp(72px, 17vw, 170px);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  color: currentColor;
+  opacity: 0.045;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+}
+.wm--left { right: auto; left: -0.04em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .hero-copy > *,
+  .js .hero-visual,
+  .js .sec-head > *,
+  .js .problem,
+  .js .about-head > *,
+  .js .about-body > *,
+  .js .strength,
+  .js .diff,
+  .js .case,
+  .js .step,
+  .js .plan,
+  .js .faq-list > *,
+  .js .contact-head > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .wm { display: none; }
+}
