@@ -417,3 +417,15 @@ a:hover { color: var(--accent-hover); }
   }
   .wm { display: none; }
 }
+
+/* 協力者登録への入口（日本語版トップ） */
+.talent-band { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 28px; margin-top: 40px; padding: 24px 32px; background: var(--ink); color: var(--on-dark); text-decoration: none; transition: background-color .15s; }
+.talent-band:hover { background: #1f2a33; color: var(--on-dark); }
+.talent-band__label { font-size: 12px; color: var(--accent-on-dark); letter-spacing: .08em; }
+.talent-band__text { font-size: 15px; line-height: 1.8; }
+.talent-band__text strong { color: #fff; margin-right: 6px; }
+.talent-band__go { display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 22px; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; white-space: nowrap; }
+@media (max-width: 860px) {
+  .talent-band { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 28px; padding: 22px 20px; }
+  .talent-band__go { justify-content: center; }
+}

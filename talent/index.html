@@ -44,6 +44,16 @@
   .t-purpose { padding: 20px 24px; background: var(--bg); border: 1px solid var(--line); font-size: 13px; line-height: 1.8; color: var(--text-2); }
   .t-purpose strong { display: block; margin-bottom: 6px; font-size: 14px; color: var(--ink); }
   .t-purpose ul { margin: 0; padding-left: 1.2em; }
+  .t-sample { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 0; background: var(--white); border: 1px solid var(--ink); }
+  .t-sample__head { display: flex; flex-direction: column; gap: 10px; padding: 32px; background: var(--ink); color: var(--on-dark); }
+  .t-sample__head .mono { font-size: 12px; color: var(--accent-on-dark); letter-spacing: .08em; }
+  .t-sample__head h3 { font-size: 24px; font-weight: 700; color: #fff; }
+  .t-sample__head p { font-size: 13px; line-height: 1.8; }
+  .t-sample dl { display: grid; grid-template-columns: 150px minmax(0, 1fr); margin: 0; padding: 20px 32px; }
+  .t-sample dt, .t-sample dd { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.8; }
+  .t-sample dt { color: var(--text-3); }
+  .t-sample dd { margin: 0; color: var(--ink); }
+  .t-sample dt:last-of-type, .t-sample dd:last-of-type { border-bottom: 0; }
   .t-proto { padding: 12px 16px; background: #fff6e8; border: 1px dashed var(--placeholder); font-size: 13px; line-height: 1.7; color: #7a4a10; }
   .t-preview { white-space: pre-wrap; font-family: var(--mono); font-size: 12px; line-height: 1.7; padding: 16px; background: var(--bg); border: 1px solid var(--line); }
   @media (max-width: 1180px) {
@@ -61,6 +71,10 @@
     .t-points { padding: 22px 20px; }
     .t-sec .wrap { padding-top: 64px; padding-bottom: 64px; gap: 32px; }
     .t-cards, .steps.four { grid-template-columns: minmax(0, 1fr); }
+    .t-sample { grid-template-columns: minmax(0, 1fr); }
+    .t-sample__head { padding: 24px 20px; }
+    .t-sample dl { grid-template-columns: minmax(0, 1fr); padding: 8px 20px 16px; }
+    .t-sample dt { padding-bottom: 0; border-bottom: 0; }
     .form { padding: 24px 18px; }
   }
 </style>
@@ -140,6 +154,21 @@
         <div class="t-card"><span class="mono">ENGINEER ／ 20年以上</span><h3>カメラレンズの光学設計</h3><p>量産品の設計から、試作・評価までを経験。→ 中国メーカーの設計レビューに、オンラインで助言。</p></div>
         <div class="t-card"><span class="mono">ENGINEER ／ 10〜20年</span><h3>薄膜・コーティングの生産技術</h3><p>成膜条件の立ち上げと歩留まり改善を担当。→ 台湾工場の設備立ち上げに、数日の立ち会い。</p></div>
         <div class="t-card"><span class="mono">SALES ／ 10〜20年</span><h3>光学部品の技術営業</h3><p>中華圏の客先と長く取引。→ 日本の部品メーカーの、売り込み先の選定とキーマンへの紹介。</p></div>
+      </div>
+      <div class="t-sample" id="sample" aria-labelledby="sample-title">
+        <div class="t-sample__head">
+          <span class="mono">SAMPLE PROFILE</span>
+          <h3 id="sample-title">木村 隆治</h3>
+          <p>有限会社シン・ワールド（NW）代表。登録内容の見本として、本人の了解を得て実名で載せています。登録者の方の情報は、このように公開することはありません。</p>
+        </div>
+        <dl>
+          <dt>立場</dt><dd>エンジニア・営業の両方</dd>
+          <dt>得意な分野</dt><dd>光学設計・光学材料／薄膜・コーティング／営業・代理店業務</dd>
+          <dt>これまでの経験</dt><dd>光学設計・光学材料の知見をもとに、2018年に光学関連事業を開始。自社の低反射コーティング GLC が vivo X100 Ultra／X200 Ultra に採用。日本の光学メーカーと中国・台湾の企業の紹介は100件以上</dd>
+          <dt>関わり方</dt><dd>客先の紹介／出張・立ち会い（日本・中国・台湾）／継続の業務委託</dd>
+          <dt>拠点</dt><dd>横浜（中国・上海、台湾・台北の拠点と連携）</dd>
+          <dt>ひとこと</dt><dd>一社だけでは越えられない壁も、技術を持つ者同士が手を取り合えば越えられる。光学の経験をお持ちの方と、日中台の案件をつないでいきたいと考えています。</dd>
+        </dl>
       </div>
     </div>
   </section>
