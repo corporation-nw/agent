@@ -429,3 +429,44 @@ a:hover { color: var(--accent-hover); }
   .talent-band { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 28px; padding: 22px 20px; }
   .talent-band__go { justify-content: center; }
 }
+
+/* 協力者を見る／登録する の2択（日本語版トップ、2026-12-10） */
+.hero-talent { font-size: 14px; line-height: 1.8; color: var(--text-3); }
+.hero-talent a { font-weight: 500; }
+.hero-talent span { margin: 0 8px; color: var(--text-4); }
+.talent-choice { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.talent-choice__item { display: flex; flex-direction: column; gap: 10px; padding: 28px 32px; background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--accent); color: var(--ink); text-decoration: none; transition: border-color .15s, background-color .15s; }
+.talent-choice__item:hover { color: var(--ink); border-color: var(--accent); }
+.talent-choice__item--dark { background: var(--ink); border-color: var(--ink); color: var(--on-dark); }
+.talent-choice__item--dark:hover { background: #1f2a33; color: var(--on-dark); border-color: #1f2a33; }
+.talent-choice__label { font-size: 12px; color: var(--accent); letter-spacing: .08em; }
+.talent-choice__item--dark .talent-choice__label { color: var(--accent-on-dark); }
+.talent-choice__item strong { font-size: 20px; }
+.talent-choice__item--dark strong { color: #fff; }
+.talent-choice__text { font-size: 14px; line-height: 1.8; color: var(--text-2); }
+.talent-choice__item--dark .talent-choice__text { color: var(--on-dark); }
+.talent-choice__go { display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; height: 48px; margin-top: 6px; padding: 0 22px; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; }
+@media (max-width: 860px) {
+  .hero-talent { order: 7; font-size: 13px; }
+  .talent-choice { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 28px; }
+  .talent-choice__item { padding: 22px 20px; }
+  .talent-choice__go { align-self: stretch; justify-content: center; }
+}
+/* メニューが増えた分（協力者を見る・協力者登録）、中間幅でロゴがつぶれないようにする */
+@media (min-width: 861px) {
+  .brand { flex-shrink: 0; }
+  .brand-name { white-space: nowrap; }
+}
+@media (min-width: 861px) and (max-width: 1280px) {
+  :lang(ja) .nav { gap: 16px; }
+  :lang(ja) .brand-sub { display: none; }
+}
+@media (min-width: 861px) and (max-width: 1080px) {
+  :lang(ja) .nav .lang-link:not(:first-of-type) { display: none; }
+}
+@media (min-width: 1281px) {
+  :lang(ja) .nav { gap: 24px; }
+}
+@media (min-width: 1281px) and (max-width: 1480px) {
+  :lang(ja) .brand-sub { display: none; }
+}
