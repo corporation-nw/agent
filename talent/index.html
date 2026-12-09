@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 試作：公開までは検索に出さない。トップ（/agent/）からはまだリンクしない -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://cnw2026.com/agent/talent/">
+<title>NW agent ｜ 協力者登録（光学のエンジニア・営業の方へ）</title>
+<meta name="description" content="日本・中国・台湾の光学／カメラ業界の案件に、エンジニア・営業として協力していただける方を募集しています。登録は無料、案件ごとに受けるかを選べます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="/js/analytics.js" defer></script>
+<style>
+  .t-hero .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; align-items: center; padding-top: 88px; padding-bottom: 80px; }
+  .t-hero h1 { font-size: 52px; line-height: 1.3; font-weight: 700; }
+  .t-hero .hero-lead { max-width: 600px; }
+  .t-points { display: flex; flex-direction: column; gap: 14px; padding: 32px; background: var(--white); border: 1px solid var(--line); list-style: none; margin: 0; }
+  .t-points li { display: flex; gap: 12px; font-size: 15px; line-height: 1.7; }
+  .t-points li::before { content: ""; flex-shrink: 0; width: 8px; height: 8px; margin-top: 9px; background: var(--accent); }
+  .t-sec .wrap { display: flex; flex-direction: column; gap: 48px; padding-top: 104px; padding-bottom: 104px; }
+  .t-sec.alt { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .t-sec .lead { font-size: 16px; line-height: 1.9; color: var(--text-2); max-width: 760px; }
+  .t-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .t-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; background: var(--bg); border: 1px solid var(--line); }
+  .t-sec:not(.alt) .t-card { background: var(--white); }
+  .t-card .mono { font-size: 12px; color: var(--accent); }
+  .t-card h3 { font-size: 18px; font-weight: 700; }
+  .t-card p { font-size: 14px; line-height: 1.8; color: var(--text-2); }
+  .t-tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+  .t-tags li { padding: 8px 14px; font-size: 14px; background: var(--accent-soft); color: var(--accent-hover); }
+  .steps.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .t-check { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin: 0; padding: 0; }
+  .t-check legend { font-size: 14px; font-weight: 500; margin-bottom: 8px; padding: 0; }
+  .t-check label { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; font-size: 14px; font-weight: 400; background: var(--bg); border: 1px solid var(--line); cursor: pointer; }
+  .t-check input { accent-color: var(--accent); margin: 0; }
+  .t-check label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+  .field select { min-height: 48px; padding: 0 14px; font: inherit; font-size: 15px; background: var(--white); border: 1px solid var(--field); border-radius: 0; color: var(--ink); }
+  .t-agree { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.7; }
+  .t-agree input { margin-top: 5px; accent-color: var(--accent); }
+  .t-purpose { padding: 20px 24px; background: var(--bg); border: 1px solid var(--line); font-size: 13px; line-height: 1.8; color: var(--text-2); }
+  .t-purpose strong { display: block; margin-bottom: 6px; font-size: 14px; color: var(--ink); }
+  .t-purpose ul { margin: 0; padding-left: 1.2em; }
+  .t-proto { padding: 12px 16px; background: #fff6e8; border: 1px dashed var(--placeholder); font-size: 13px; line-height: 1.7; color: #7a4a10; }
+  .t-preview { white-space: pre-wrap; font-family: var(--mono); font-size: 12px; line-height: 1.7; padding: 16px; background: var(--bg); border: 1px solid var(--line); }
+  @media (max-width: 1180px) {
+    .t-hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .t-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .steps.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 860px) {
+    .t-hero .wrap { padding-top: 48px; padding-bottom: 48px; }
+    .t-hero .hero-copy { display: flex; gap: 20px; }
+    .t-hero h1 { font-size: 32px; order: 0; }
+    .t-hero .eyebrow, .t-hero .hero-lead, .t-hero .hero-actions { order: 0; }
+    .t-hero .hero-actions { flex-direction: column; }
+    .t-hero .hero-actions .btn { width: 100%; }
+    .t-points { padding: 22px 20px; }
+    .t-sec .wrap { padding-top: 64px; padding-bottom: 64px; gap: 32px; }
+    .t-cards, .steps.four { grid-template-columns: minmax(0, 1fr); }
+    .form { padding: 24px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="brand-name">NW agent</span>
+      <span class="brand-sub">日中台 光学ビジネスマッチング</span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="ページ内メニュー">
+      <a href="#safe">名前を出さない仕組み</a>
+      <a href="#work">お願いする仕事</a>
+      <a href="#flow">登録の流れ</a>
+      <a href="#faq">よくある質問</a>
+      <a href="../">NW agent トップ</a>
+      <a class="nav-cta" href="#register">協力者として登録する</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="t-hero grid-bg">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow">FOR ENGINEERS &amp; SALES</span>
+        <h1>名前は出さずに、<br>光学の経験を活かす。</h1>
+        <p class="hero-lead">日本の光学メーカーと中国・台湾の企業をつなぐ案件で、「この工程がわかる人に話を聞きたい」という声が増えています。会社名もお名前も出さずに登録でき、受けるかどうかは案件ごとに選べます。まずは話を聞いてみる、だけでも歓迎です。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#register">協力者として登録する
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-outline" href="#safe">名前を出さない仕組み</a>
+        </div>
+      </div>
+      <ul class="t-points" aria-label="登録のポイント">
+        <li>会社名・本名の入力は不要。ニックネームと個人のメールで登録できます</li>
+        <li>勤務先には一切連絡しません。やりとりは個人の連絡先だけで行います</li>
+        <li>客先には「光学設計20年の方」のように経験だけで紹介し、お名前は同意なしに出しません</li>
+        <li>無理な依頼はしません。断っても不利益はありません</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="t-sec alt" id="safe" aria-labelledby="safe-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title" id="safe-title">勤務先に知られない形で、やりとりします</h2>
+      </div>
+      <p class="lead">メーカーにお勤めの方にも安心して登録していただけるよう、お名前やお勤め先が伝わらない形で進めることを約束します。</p>
+      <div class="t-cards">
+        <div class="t-card"><span class="mono">ANONYMOUS</span><h3>匿名で登録できます</h3><p>入力するのは、得意な分野・経験年数・対応できる言語などの経験だけ。会社名・本名・顔写真はうかがいません。</p></div>
+        <div class="t-card"><span class="mono">PRIVATE</span><h3>勤務先には連絡しません</h3><p>ご連絡は、登録いただいた個人のメールなどだけで行います。会社のアドレスや電話にご連絡することはありません。</p></div>
+        <div class="t-card"><span class="mono">CONSENT</span><h3>紹介は経験だけで</h3><p>客先には「レンズ設計の経験20年以上の方」のように経験だけでお伝えします。お名前を出すのは、ご本人が同意した場合だけです。</p></div>
+        <div class="t-card"><span class="mono">NO CONFLICT</span><h3>勤務先と重なる案件は頼みません</h3><p>お勤め先の競合にあたる仕事や、勤務先の秘密に触れる仕事はお願いしません。就業規則の範囲でご判断ください。</p></div>
+        <div class="t-card"><span class="mono">NO PRESSURE</span><h3>無理な依頼はしません</h3><p>案件はご都合と得意分野に合うものだけをご相談します。断っても、次のご連絡が減ることはありません。</p></div>
+        <div class="t-card"><span class="mono">NDA</span><h3>お互いの秘密を守ります</h3><p>案件の詳細は秘密保持契約を結んでからお伝えします。ご本人の情報も同じように守ります。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="t-sec" id="persona" aria-labelledby="persona-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title" id="persona-title">こんな経験が、求められています</h2>
+      </div>
+      <p class="lead">客先からは、肩書きよりも「その工程を実際にやったことがあるか」が問われます。たとえば、こんな方の経験が力になります（イメージです）。</p>
+      <div class="t-cards">
+        <div class="t-card"><span class="mono">ENGINEER ／ 20年以上</span><h3>カメラレンズの光学設計</h3><p>量産品の設計から、試作・評価までを経験。→ 中国メーカーの設計レビューに、オンラインで助言。</p></div>
+        <div class="t-card"><span class="mono">ENGINEER ／ 10〜20年</span><h3>薄膜・コーティングの生産技術</h3><p>成膜条件の立ち上げと歩留まり改善を担当。→ 台湾工場の設備立ち上げに、数日の立ち会い。</p></div>
+        <div class="t-card"><span class="mono">SALES ／ 10〜20年</span><h3>光学部品の技術営業</h3><p>中華圏の客先と長く取引。→ 日本の部品メーカーの、売り込み先の選定とキーマンへの紹介。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="t-sec alt" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title" id="work-title">お願いする仕事の例</h2>
+      </div>
+      <div class="t-cards">
+        <div class="t-card"><span class="mono">TECH</span><h3>技術の相談・助言</h3><p>光学設計・加工・コーティング・評価などについて、客先や当社からの質問に答えていただきます。オンラインでも対応できます。</p></div>
+        <div class="t-card"><span class="mono">ON-SITE</span><h3>評価・立ち会い</h3><p>サンプル評価、工場の監査、設備の立ち上げなどに、専門家として同席していただきます（国内・中国・台湾）。</p></div>
+        <div class="t-card"><span class="mono">SALES</span><h3>営業・客先の紹介</h3><p>ご経験のある業界・地域で、製品の売り込み先探しや、キーマンへの紹介に協力していただきます。</p></div>
+        <div class="t-card"><span class="mono">MEETING</span><h3>商談への同席</h3><p>技術的な内容が多い打ち合わせで、内容の確認や説明の補足をしていただきます。</p></div>
+        <div class="t-card"><span class="mono">LANGUAGE</span><h3>技術通訳・翻訳</h3><p>日本語・中国語・英語のうち、専門用語がわかる方に、資料の翻訳や打ち合わせの通訳をお願いします。</p></div>
+        <div class="t-card"><span class="mono">PROJECT</span><h3>継続の業務委託</h3><p>開発やサプライヤー管理など、一定の期間続く案件に、業務委託として加わっていただきます。</p></div>
+      </div>
+      <div>
+        <p class="lead" style="margin-bottom: 16px;">こんな分野のご経験がある方を歓迎します。</p>
+        <ul class="t-tags">
+          <li>光学設計</li><li>レンズ加工・成形</li><li>薄膜・コーティング</li><li>光学評価・検査</li><li>カメラモジュール</li><li>機構設計</li><li>生産技術・品質保証</li><li>光学材料・ガラス</li><li>営業・商社</li><li>技術通訳・翻訳</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow t-sec" id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title" id="flow-title">登録から参加までの流れ</h2>
+      </div>
+      <ol class="steps four">
+        <li class="step"><span class="step-num">STEP 01</span><h3>匿名で登録</h3><p>ニックネームと個人のメールで、得意な分野と関わり方を選びます。</p></li>
+        <li class="step"><span class="step-num">STEP 02</span><h3>ごあいさつ</h3><p>NWの担当者からご連絡し、ご希望の方とはオンラインで15〜30分お話しします（カメラなしでも大丈夫です）。</p></li>
+        <li class="step"><span class="step-num">STEP 03</span><h3>案件のご連絡</h3><p>合いそうな案件があれば、客先の名前を伏せて概要をお伝えします。受けるかどうかはご自身で決められます。</p></li>
+        <li class="step"><span class="step-num">STEP 04</span><h3>条件を決めて参加</h3><p>秘密保持契約を結び、内容・期間・報酬を決めてから参加していただきます。契約やお支払いのために本名をうかがうのは、この段階です。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="flex-direction: column; gap: 12px;">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title" id="faq-title">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>登録すると、必ず仕事を受けないといけませんか？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>いいえ。案件ごとにご連絡しますので、受けるかどうかはその都度お決めください。登録だけでも歓迎です。</p></details>
+        <details><summary>本名や会社名を書かずに登録して大丈夫ですか？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>大丈夫です。登録とご相談の段階は、ニックネームと個人のメールアドレスだけで進められます。本名をうかがうのは、案件を受けると決めて、契約やお支払いの手続きをするときだけです。</p></details>
+        <details><summary>勤務先に知られることはありませんか？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>NWから勤務先に連絡することはありません。客先にご紹介するときも、経験の内容だけをお伝えし、お名前や勤務先はご本人の同意がない限り出しません。</p></details>
+        <details><summary>会社に勤めながらでも登録できますか？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>できます。ただし、お勤め先の就業規則（副業や秘密保持の決まり）の範囲でお願いします。勤務先と利害が重なる案件はお願いしません。</p></details>
+        <details><summary>報酬はどうなりますか？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>案件の内容・期間に応じて、参加の前にご相談して決めます。スポットの相談は時間単位、継続の案件は業務委託契約を結ぶ形が中心です。</p></details>
+        <details><summary>登録した情報は、誰が見ますか？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>有限会社シン・ワールド（NW）の担当者だけが見ます。このページや外部に、登録者の情報を載せることはありません。客先に経歴を伝えるときも、伝える範囲を事前にご確認いただき、同意を得てからにします。</p></details>
+        <details><summary>登録を取り消したいときは？<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>sales2@cnw2018.com までご連絡ください。登録情報を削除します。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact grid-bg" id="register" aria-labelledby="register-title">
+    <div class="wrap">
+      <div class="contact-head">
+        <div class="sec-head">
+          <span class="sec-num">06</span>
+          <span class="mono" style="font-size: 13px; color: var(--text-3);">REGISTER</span>
+        </div>
+        <h2 id="register-title">協力者として<br>登録する</h2>
+        <p>入力は3分ほど。会社名・本名は不要です。登録後、NWの担当者から登録いただいたメールにご連絡します。</p>
+        <div class="t-purpose">
+          <strong>個人情報の利用目的</strong>
+          <ul>
+            <li>案件に合う協力者を探し、ご本人へ案件をご案内するため</li>
+            <li>ごあいさつ（面談）や、条件のご相談のご連絡のため</li>
+            <li>ご本人の同意を得たうえで、客先にご紹介するため</li>
+          </ul>
+          詳しくは<a href="../../privacy/">プライバシーポリシー</a>をご覧ください。
+        </div>
+      </div>
+
+      <!-- 送信先：問い合わせフォームと同じ Formspree（件名で区別）。action を空にすると試作モード（送信せず内容を表示） -->
+      <form class="form" id="talent-form" novalidate action="https://formspree.io/f/meaoeaed" method="POST">
+        <input type="hidden" name="_subject" value="NW agent 協力者登録">
+        <input type="hidden" name="きっかけ（自動）" id="f-ref" value="">
+        <p class="form-gotcha" aria-hidden="true"><label>この欄は入力しないでください<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <p class="t-proto" id="proto-note">試作版です。いまは送信されず、入力内容が画面に表示されるだけです。</p>
+
+        <div class="form-row">
+          <div class="field"><label for="f-name">お呼びする名前<span class="req">必須</span></label><input id="f-name" name="呼び名" required autocomplete="nickname" placeholder="ニックネーム・イニシャルで大丈夫です"></div>
+          <div class="field"><label for="f-email">メールアドレス<span class="req">必須</span></label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="個人のアドレスをおすすめします"></div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="f-role">立場<span class="req">必須</span></label>
+            <select id="f-role" name="立場" required>
+              <option value="">選んでください</option>
+              <option>エンジニア</option><option>営業</option><option>エンジニア・営業の両方</option><option>その他</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-org">これまでの勤務先の種類<span class="opt">任意</span></label>
+            <select id="f-org" name="勤務先の種類">
+              <option value="">選んでください</option>
+              <option>大手メーカー</option><option>中堅・中小メーカー</option><option>商社</option><option>研究機関・大学</option><option>その他</option><option>答えない</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="f-years">光学・関連分野の経験<span class="req">必須</span></label>
+            <select id="f-years" name="経験年数" required>
+              <option value="">選んでください</option>
+              <option>3年未満</option><option>3〜10年</option><option>10〜20年</option><option>20年以上</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset class="t-check" data-required>
+          <legend>得意な分野<span class="req">必須・複数可</span></legend>
+          <label><input type="checkbox" name="得意な分野" value="光学設計">光学設計</label>
+          <label><input type="checkbox" name="得意な分野" value="レンズ加工・成形">レンズ加工・成形</label>
+          <label><input type="checkbox" name="得意な分野" value="薄膜・コーティング">薄膜・コーティング</label>
+          <label><input type="checkbox" name="得意な分野" value="光学評価・検査">光学評価・検査</label>
+          <label><input type="checkbox" name="得意な分野" value="カメラモジュール">カメラモジュール</label>
+          <label><input type="checkbox" name="得意な分野" value="機構設計">機構設計</label>
+          <label><input type="checkbox" name="得意な分野" value="生産技術・品質保証">生産技術・品質保証</label>
+          <label><input type="checkbox" name="得意な分野" value="光学材料・ガラス">光学材料・ガラス</label>
+          <label><input type="checkbox" name="得意な分野" value="営業・商社">営業・商社</label>
+          <label><input type="checkbox" name="得意な分野" value="技術通訳・翻訳">技術通訳・翻訳</label>
+          <label><input type="checkbox" name="得意な分野" value="その他">その他</label>
+        </fieldset>
+
+        <fieldset class="t-check" data-required>
+          <legend>希望する関わり方<span class="req">必須・複数可</span></legend>
+          <label><input type="checkbox" name="関わり方" value="まずは話を聞きたい">まずは話を聞きたい</label>
+          <label><input type="checkbox" name="関わり方" value="スポットの相談">スポットの相談（オンライン可）</label>
+          <label><input type="checkbox" name="関わり方" value="出張・立ち会い">出張・立ち会い</label>
+          <label><input type="checkbox" name="関わり方" value="商談への同席">商談への同席</label>
+          <label><input type="checkbox" name="関わり方" value="客先の紹介">客先の紹介</label>
+          <label><input type="checkbox" name="関わり方" value="継続の業務委託">継続の業務委託</label>
+        </fieldset>
+
+        <fieldset class="t-check">
+          <legend>仕事で使える言語<span class="opt">任意・複数可</span></legend>
+          <label><input type="checkbox" name="言語" value="日本語">日本語</label>
+          <label><input type="checkbox" name="言語" value="中国語">中国語</label>
+          <label><input type="checkbox" name="言語" value="英語">英語</label>
+        </fieldset>
+
+        <div class="field"><label for="f-career">得意な製品・これまでの経験<span class="opt">任意</span></label><textarea id="f-career" name="経験" placeholder="例：スマホ用カメラレンズの設計 15年、海外工場での量産立ち上げ経験あり（会社名・製品名など、特定につながることは書かなくて大丈夫です）"></textarea></div>
+        <div class="form-row">
+          <div class="field"><label for="f-area">お住まいの地域<span class="opt">任意</span></label><input id="f-area" name="地域" placeholder="都道府県・都市まで（例：神奈川県）"></div>
+          <div class="field"><label for="f-contact">ほかの連絡先（電話・LINE ID など）<span class="opt">任意</span></label><input id="f-contact" name="ほかの連絡先"></div>
+        </div>
+        <div class="field"><label for="f-how">どこでNWを知りましたか<span class="opt">任意</span></label><input id="f-how" name="知ったきっかけ" placeholder="例：中辻会、知人の紹介、note"></div>
+
+        <label class="t-agree"><input type="checkbox" id="f-agree" name="同意" value="同意する" required>上の「個人情報の利用目的」と<a href="../../privacy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します。<span class="req">必須</span></label>
+
+        <button class="btn btn-primary" type="submit">この内容で登録する
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+        <pre class="t-preview" id="form-preview" hidden></pre>
+        <p class="form-note">メールでの登録もできます：上の項目を <a href="mailto:sales2@cnw2018.com?subject=NW%20agent%20%E5%8D%94%E5%8A%9B%E8%80%85%E7%99%BB%E9%8C%B2">sales2@cnw2018.com</a> へお送りください。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">NW agent</span>
+        <span class="mono">by NW ／ 有限会社シン・ワールド</span>
+        <a href="mailto:sales2@cnw2018.com">sales2@cnw2018.com</a>
+        <a href="../">NW agent トップ</a>
+        <a href="../../">運営会社（Corporation NW）</a>
+        <a href="../../privacy/">プライバシーポリシー</a>
+      </div>
+      <address class="office">
+        <span class="mono">JAPAN</span>
+        <span>〒231-0062<br class="pc">神奈川県横浜市中区桜木町2-2<br class="pc">港陽ビル THE CODE 横浜 4階</span>
+      </address>
+      <address class="office">
+        <span class="mono">CHINA</span>
+        <span>上海市浦东新区惠南镇<br class="pc">南祝路2999弄8号403室A20</span>
+      </address>
+      <address class="office">
+        <span class="mono">TAIWAN</span>
+        <span lang="zh-Hant-TW">臺北市大安區信義路4段263號<br class="pc">10樓之5</span>
+      </address>
+    </div>
+    <div class="copyright mono">© 2026 有限会社シン・ワールド</div>
+  </div>
+</footer>
+
+<script src="../js/motion.js" defer></script>
+<script>
+// mobile menu
+const menuBtn = document.querySelector('.menu-btn');
+const nav = document.getElementById('site-nav');
+menuBtn.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
+nav.addEventListener('click', (e) => {
+  if (e.target.closest('a')) { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+});
+
+// QR などから来たときのきっかけ（?ref=nakatsuji など）を記録
+const ref = new URLSearchParams(location.search).get('ref');
+if (ref) document.getElementById('f-ref').value = ref.slice(0, 40);
+
+// 登録フォーム
+const form = document.getElementById('talent-form');
+const status = document.getElementById('form-status');
+const preview = document.getElementById('form-preview');
+const submitBtn = form.querySelector('button[type="submit"]');
+const endpoint = form.getAttribute('action');
+if (endpoint) document.getElementById('proto-note').hidden = true;
+
+function show(text, state) { status.textContent = text; status.dataset.state = state; status.hidden = false; }
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  for (const fs of form.querySelectorAll('fieldset[data-required]')) {
+    if (!fs.querySelector('input:checked')) {
+      show('「' + fs.querySelector('legend').firstChild.textContent.trim() + '」を1つ以上選んでください。', 'ng');
+      fs.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+  }
+  if (!form.reportValidity()) return;
+  const data = new FormData(form);
+  if (!endpoint) {
+    const lines = [];
+    for (const [k, v] of data) if (!k.startsWith('_') && v) lines.push(k + '：' + v);
+    preview.textContent = lines.join('\n');
+    preview.hidden = false;
+    show('試作版のため送信していません。実際にはこの内容が担当者に届きます。', 'ok');
+    return;
+  }
+  submitBtn.disabled = true;
+  show('送信中…', 'sending');
+  try {
+    const res = await fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+    if (!res.ok) throw new Error(String(res.status));
+    form.reset();
+    show('ご登録ありがとうございます。3営業日以内に、NWの担当者からメールでご連絡します。', 'ok');
+  } catch (err) {
+    submitBtn.disabled = false;
+    show('送信できませんでした。時間をおいて試すか、sales2@cnw2018.com へ直接お送りください。', 'ng');
+  }
+});
+</script>
+</body>
+</html>
